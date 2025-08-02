@@ -63,8 +63,15 @@ npm start
 You’ll see the React app on:
 http://localhost:3000
 Initially shows: Login/Signup
+<img width="1920" height="1080" alt="Screenshot (330)" src="https://github.com/user-attachments/assets/e6b9f266-7d27-4b86-a8b6-6115d2370331" />
+
+
 
 On clicking “Continue”: shows Intern Dashboard with data from backend
+<img width="1920" height="1080" alt="Screenshot (331)" src="https://github.com/user-attachments/assets/add27934-e211-4dae-a806-bf6e58c20b95" />
+
+
+
 
 🔁 BONUS: Use Proxy to Avoid CORS (Optional)
 In /frontend/package.json, add:
